@@ -252,7 +252,7 @@ color="primary|success|warning|danger|info"
 <body class="bg-background-light dark:bg-background-dark">
     <x-layout.navbar active-route="my-page" />
     
-    <x-sections.hero title="Welcome" />
+    <x-ui.hero title="Welcome" />
     
     <main class="max-w-7xl mx-auto px-4 py-12">
         <x-ui.card>

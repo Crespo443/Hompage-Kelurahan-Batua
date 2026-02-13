@@ -2,8 +2,8 @@
     Divider Component
 
     Usage:
-    <x-sections.divider />
-    <x-sections.divider text="Atau" />
+    <x-ui.divider />
+    <x-ui.divider text="Atau" />
 --}}
 
 @props([

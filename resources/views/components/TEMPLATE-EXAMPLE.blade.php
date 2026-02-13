@@ -26,7 +26,7 @@
     <x-layout.navbar active-route="home" />
 
     {{-- HERO SECTION --}}
-    <x-sections.hero
+    <x-ui.hero
         background="gradient"
         size="lg"
     >
@@ -45,26 +45,26 @@
         </x-slot:subtitle>
 
         <x-slot:actions>
-            <x-sections.search-bar
+            <x-ui.search-bar
                 placeholder="Cari informasi..."
                 button-text="Cari"
                 size="lg"
             />
         </x-slot:actions>
-    </x-sections.hero>
+    </x-ui.hero>
 
     {{-- MAIN CONTENT --}}
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
         {{-- STATISTICS SECTION --}}
         <section class="mb-16">
-            <x-sections.section-header
+            <x-ui.section-header
                 title="Statistik Terkini"
                 subtitle="Data real-time yang selalu ter-update"
             />
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <x-sections.stat-card
+                <x-ui.stat-card
                     title="Total Penduduk"
                     value="5,432"
                     icon="people"
@@ -73,7 +73,7 @@
                     color="primary"
                 />
 
-                <x-sections.stat-card
+                <x-ui.stat-card
                     title="Surat Terbit"
                     value="1,234"
                     icon="description"
@@ -81,7 +81,7 @@
                     color="success"
                 />
 
-                <x-sections.stat-card
+                <x-ui.stat-card
                     title="Pengaduan Selesai"
                     value="98"
                     icon="check_circle"
@@ -91,7 +91,7 @@
             </div>
         </section>
 
-        <x-sections.divider text="Atau" />
+        <x-ui.divider text="Atau" />
 
         {{-- FORM SECTION --}}
         <section class="mb-16">
@@ -166,7 +166,7 @@
                         />
 
                         {{-- File Upload --}}
-                        <x-sections.file-upload
+                        <x-ui.file-upload
                             name="document"
                             label="Upload KTP/KK"
                             accept=".jpg,.png,.pdf"
@@ -191,30 +191,30 @@
             </div>
         </section>
 
-        <x-sections.divider />
+        <x-ui.divider />
 
         {{-- CONTACT INFO SECTION --}}
         <section class="mb-16">
-            <x-sections.section-header
+            <x-ui.section-header
                 title="Informasi Kontak"
                 subtitle="Hubungi kami untuk informasi lebih lanjut"
             />
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <x-sections.contact-info
+                <x-ui.contact-info
                     icon="place"
                     title="Alamat"
                     content="Jl. Merdeka No. 123, Jakarta"
                 />
 
-                <x-sections.contact-info
+                <x-ui.contact-info
                     icon="email"
                     title="Email"
                     content="info@kelurahan.go.id"
                     link="mailto:info@kelurahan.go.id"
                 />
 
-                <x-sections.contact-info
+                <x-ui.contact-info
                     icon="call"
                     title="Telepon"
                     content="(021) 1234-5678"
@@ -225,7 +225,7 @@
 
         {{-- CARDS GRID SECTION --}}
         <section class="mb-16">
-            <x-sections.section-header
+            <x-ui.section-header
                 title="Layanan Kami"
                 subtitle="Berbagai layanan untuk kemudahan Anda"
             />
@@ -280,7 +280,7 @@
 
         {{-- BADGES EXAMPLE --}}
         <section class="mb-16">
-            <x-sections.section-header
+            <x-ui.section-header
                 title="Status & Kategori"
                 subtitle="Contoh penggunaan badges"
                 size="md"
@@ -299,7 +299,7 @@
 
         {{-- BUTTONS EXAMPLE --}}
         <section class="mb-16">
-            <x-sections.section-header
+            <x-ui.section-header
                 title="Tombol Action"
                 subtitle="Berbagai varian tombol"
                 size="md"
@@ -319,7 +319,7 @@
 
         {{-- ICONS EXAMPLE --}}
         <section class="mb-16">
-            <x-sections.section-header
+            <x-ui.section-header
                 title="Icons Collection"
                 subtitle="Material Icons yang tersedia"
                 size="md"

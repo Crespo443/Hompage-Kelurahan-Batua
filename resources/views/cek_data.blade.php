@@ -2,25 +2,22 @@
 <html lang="id">
 
 {{-- HEAD COMPONENT --}}
-<x-layout.head
-    title="Layanan Data Kependudukan | Kelurahan Portal"
-    primary-color="#0a61b8"
-    font-family="Public Sans"
-/>
+<x-layout.head title="Layanan Data Kependudukan | Kelurahan Portal" primary-color="#0a61b8" font-family="Public Sans" />
 
-<body class="font-display bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 transition-colors duration-200 min-h-screen flex flex-col">
+<body
+    class="font-display bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 transition-colors duration-200 min-h-screen flex flex-col">
 
     {{-- NAVIGATION --}}
     <x-layout.navbar active-route="cek-data" />
 
     {{-- HERO SECTION --}}
-    <x-sections.hero size="xl" background="white">
+    <x-ui.hero size="xl" background="white">
         <x-slot:title>Layanan Data Kependudukan Digital</x-slot:title>
 
         <x-slot:subtitle>
             Cek dan perbarui data kependudukan Anda dengan mudah melalui portal layanan digital kami.
         </x-slot:subtitle>
-    </x-sections.hero>
+    </x-ui.hero>
 
     <main class="flex-grow">
 
@@ -38,13 +35,8 @@
                     <form class="space-y-6" method="POST" action="#">
                         @csrf
 
-                        <x-ui.input
-                            name="nik"
-                            label="NIK (Nomor Induk Kependudukan)"
-                            placeholder="Masukkan 16 Digit NIK Anda"
-                            icon="badge"
-                            :required="true"
-                        />
+                        <x-ui.input name="nik" label="NIK (Nomor Induk Kependudukan)"
+                            placeholder="Masukkan 16 Digit NIK Anda" icon="badge" :required="true" />
 
                         <p class="text-sm text-slate-400 dark:text-slate-500">
                             *Pastikan NIK yang Anda masukkan sesuai dengan KTP atau Kartu Keluarga.
@@ -61,7 +53,7 @@
         </section>
 
         {{-- DIVIDER --}}
-        <x-sections.divider text="Atau" class="max-w-4xl mx-auto px-4" />
+        <x-ui.divider text="Atau" class="max-w-4xl mx-auto px-4" />
 
         {{-- FORM INPUT DATA SECTION --}}
         <section class="pb-12 px-4">
@@ -78,54 +70,26 @@
                         @csrf
 
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <x-ui.input
-                                name="name"
-                                label="Nama Lengkap"
-                                placeholder="Sesuai KTP"
-                                icon="person"
-                                :required="true"
-                            />
+                            <x-ui.input name="name" label="Nama Lengkap" placeholder="Sesuai KTP" icon="person"
+                                :required="true" />
 
-                            <x-ui.input
-                                name="phone"
-                                type="tel"
-                                label="Nomor HP (WhatsApp)"
-                                placeholder="Contoh: 081234567890"
-                                icon="phone"
-                                :required="true"
-                            />
+                            <x-ui.input name="phone" type="tel" label="Nomor HP (WhatsApp)"
+                                placeholder="Contoh: 081234567890" icon="phone" :required="true" />
                         </div>
 
-                        <x-ui.select
-                            name="category"
-                            label="Kategori Data"
-                            :options="[
+                        <x-ui.select name="category" label="Kategori Data" :options="[
                                 ['value' => 'pindah', 'label' => 'Pindah Datang / Domisili'],
                                 ['value' => 'lahir', 'label' => 'Laporan Kelahiran'],
                                 ['value' => 'mati', 'label' => 'Laporan Kematian'],
                                 ['value' => 'alamat', 'label' => 'Perubahan Alamat'],
                                 ['value' => 'lainnya', 'label' => 'Lain-lain'],
-                            ]"
-                            placeholder="Pilih Kategori Pembaruan"
-                            :required="true"
-                        />
+                            ]" placeholder="Pilih Kategori Pembaruan" :required="true" />
 
-                        <x-ui.textarea
-                            name="address"
-                            label="Alamat Lengkap"
-                            placeholder="Tuliskan alamat domisili saat ini"
-                            rows="4"
-                            :required="true"
-                        />
+                        <x-ui.textarea name="address" label="Alamat Lengkap"
+                            placeholder="Tuliskan alamat domisili saat ini" rows="4" :required="true" />
 
-                        <x-sections.file-upload
-                            name="document"
-                            label="Unggah Scan KTP / KK"
-                            accept=".jpg,.jpeg,.png,.pdf"
-                            max-size="2MB"
-                            description="Format: JPG, PNG, atau PDF"
-                            :required="true"
-                        />
+                        <x-ui.file-upload name="document" label="Unggah Scan KTP / KK" accept=".jpg,.jpeg,.png,.pdf"
+                            max-size="2MB" description="Format: JPG, PNG, atau PDF" :required="true" />
 
                         <x-slot:footer>
                             <div class="flex justify-end gap-4">
@@ -145,16 +109,13 @@
         {{-- INFO SECTION --}}
         <section class="pb-20 px-4">
             <div class="max-w-4xl mx-auto">
-                <x-sections.section-header
-                    title="Informasi Penting"
-                    subtitle="Hal yang perlu Anda ketahui"
-                    size="md"
-                />
+                <x-ui.section-header title="Informasi Penting" subtitle="Hal yang perlu Anda ketahui" size="md" />
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <x-ui.card padding="md">
                         <div class="text-center">
-                            <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <div
+                                class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                                 <x-ui.icon name="security" size="lg" color="text-primary" />
                             </div>
                             <h3 class="font-bold mb-2">Keamanan Data</h3>
@@ -166,7 +127,8 @@
 
                     <x-ui.card padding="md">
                         <div class="text-center">
-                            <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <div
+                                class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                                 <x-ui.icon name="schedule" size="lg" color="text-primary" />
                             </div>
                             <h3 class="font-bold mb-2">Proses Cepat</h3>
@@ -178,7 +140,8 @@
 
                     <x-ui.card padding="md">
                         <div class="text-center">
-                            <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <div
+                                class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                                 <x-ui.icon name="support_agent" size="lg" color="text-primary" />
                             </div>
                             <h3 class="font-bold mb-2">Dukungan 24/7</h3>

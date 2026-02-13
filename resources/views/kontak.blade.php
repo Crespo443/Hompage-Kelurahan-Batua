@@ -14,7 +14,7 @@
     <x-layout.navbar active-route="kontak" />
 
     {{-- HERO SECTION --}}
-    <x-sections.hero size="lg" background="white">
+    <x-ui.hero size="lg" background="white">
         <x-slot:title>
             Hubungi <span class="text-primary">Kami</span>
         </x-slot:title>
@@ -22,7 +22,7 @@
         <x-slot:subtitle>
             Punya pertanyaan atau ingin memberikan saran untuk kemajuan Kelurahan kita? Kami siap mendengarkan aspirasi dan melayani kebutuhan administrasi Anda.
         </x-slot:subtitle>
-    </x-sections.hero>
+    </x-ui.hero>
 
     {{-- MAIN CONTENT --}}
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
@@ -43,27 +43,27 @@
                     </div>
 
                     <div class="space-y-6">
-                        <x-sections.contact-info
+                        <x-ui.contact-info
                             icon="place"
                             title="Alamat"
                             content="Jl. Merdeka No. 123, Pusat Kota, Jakarta 12345"
                         />
 
-                        <x-sections.contact-info
+                        <x-ui.contact-info
                             icon="call"
                             title="Telepon"
                             content="(021) 1234-5678"
                             link="tel:02112345678"
                         />
 
-                        <x-sections.contact-info
+                        <x-ui.contact-info
                             icon="email"
                             title="Email"
                             content="info@kelurahan-digital.go.id"
                             link="mailto:info@kelurahan-digital.go.id"
                         />
 
-                        <x-sections.contact-info
+                        <x-ui.contact-info
                             icon="schedule"
                             title="Jam Operasional"
                             content="Senin - Jumat: 08:00 - 16:00 WIB"

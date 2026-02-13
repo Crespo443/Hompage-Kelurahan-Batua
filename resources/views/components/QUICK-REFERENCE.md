@@ -92,7 +92,7 @@ Referensi cepat untuk semua komponen yang tersedia.
 
 ### Hero
 ```blade
-<x-sections.hero 
+<x-ui.hero 
     title="Title"
     subtitle="Subtitle"
     background="white|gradient|transparent"
@@ -100,17 +100,17 @@ Referensi cepat untuk semua komponen yang tersedia.
 />
 
 {{-- Or with slots --}}
-<x-sections.hero>
+<x-ui.hero>
     <x-slot:title>Custom Title</x-slot:title>
     <x-slot:subtitle>Custom Subtitle</x-slot:subtitle>
     <x-slot:badge><x-ui.badge>New</x-ui.badge></x-slot:badge>
     <x-slot:actions><x-ui.button>CTA</x-ui.button></x-slot:actions>
-</x-sections.hero>
+</x-ui.hero>
 ```
 
 ### Search Bar
 ```blade
-<x-sections.search-bar 
+<x-ui.search-bar 
     placeholder="Search..."
     action="/search"
     button-text="Search"
@@ -120,7 +120,7 @@ Referensi cepat untuk semua komponen yang tersedia.
 
 ### Section Header
 ```blade
-<x-sections.section-header 
+<x-ui.section-header 
     title="Section Title"
     subtitle="Description"
     size="sm|md|lg"
@@ -129,7 +129,7 @@ Referensi cepat untuk semua komponen yang tersedia.
 
 ### Stat Card
 ```blade
-<x-sections.stat-card 
+<x-ui.stat-card 
     title="Total Users"
     value="5,432"
     icon="people"
@@ -141,7 +141,7 @@ Referensi cepat untuk semua komponen yang tersedia.
 
 ### Contact Info
 ```blade
-<x-sections.contact-info 
+<x-ui.contact-info 
     icon="place"
     title="Address"
     content="123 Main St"
@@ -151,7 +151,7 @@ Referensi cepat untuk semua komponen yang tersedia.
 
 ### File Upload
 ```blade
-<x-sections.file-upload 
+<x-ui.file-upload 
     name="file"
     label="Upload File"
     accept=".jpg,.png,.pdf"
@@ -162,8 +162,8 @@ Referensi cepat untuk semua komponen yang tersedia.
 
 ### Divider
 ```blade
-<x-sections.divider />
-<x-sections.divider text="Or" />
+<x-ui.divider />
+<x-ui.divider text="Or" />
 ```
 
 ---
@@ -246,9 +246,9 @@ value="Default value"  // Set default value
 ### Grid Layout
 ```blade
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-    <x-sections.stat-card title="Stat 1" value="100" />
-    <x-sections.stat-card title="Stat 2" value="200" />
-    <x-sections.stat-card title="Stat 3" value="300" />
+    <x-ui.stat-card title="Stat 1" value="100" />
+    <x-ui.stat-card title="Stat 2" value="200" />
+    <x-ui.stat-card title="Stat 3" value="300" />
 </div>
 ```
 
@@ -322,11 +322,11 @@ Lihat semua icon di: https://fonts.google.com/icons
 
 2. **Kombinasikan komponen:**
    ```blade
-   <x-sections.hero>
+   <x-ui.hero>
        <x-slot:actions>
-           <x-sections.search-bar />
+           <x-ui.search-bar />
        </x-slot:actions>
-   </x-sections.hero>
+   </x-ui.hero>
    ```
 
 3. **Gunakan prop untuk opsi sederhana:**

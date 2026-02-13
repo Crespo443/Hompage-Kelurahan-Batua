@@ -2,7 +2,7 @@
     Contact Info Component
 
     Usage:
-    <x-sections.contact-info
+    <x-ui.contact-info
         icon="place"
         title="Alamat"
         content="Jl. Merdeka No. 123"

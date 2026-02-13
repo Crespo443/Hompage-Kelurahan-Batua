@@ -1,10 +1,10 @@
 <?php
 
-
-use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
+use Illuminate\Support\Facades\Route;
 
-Route::get('/', [HomeController::class, 'ShowProfilPage']);
+Route::get('/', [HomeController::class, 'welcome']);
+Route::get('/profil', [HomeController::class, 'ShowProfilPage']);
 Route::get('/cek-data', [HomeController::class, 'ShowCekDataPage']);
 Route::get('/data-kelurahan', [HomeController::class, 'ShowDataKelurahanPage']);
 Route::get('/kontak', [HomeController::class, 'ShowKontakPage']);
