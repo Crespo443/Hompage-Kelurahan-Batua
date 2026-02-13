@@ -14,7 +14,7 @@
     <x-layout.navbar active-route="umkm" />
 
     {{-- HERO SECTION --}}
-    <x-sections.hero
+    <x-ui.hero
         size="xl"
         background="white"
         class="relative border-b border-slate-100 dark:border-slate-800"
@@ -28,7 +28,7 @@
         </x-slot:subtitle>
 
         <x-slot:actions>
-            <x-sections.search-bar
+            <x-ui.search-bar
                 placeholder="Cari produk atau nama UMKM..."
                 button-text="Cari"
                 size="lg"
@@ -45,21 +45,21 @@
                 <x-ui.badge size="sm">Jasa</x-ui.badge>
             </div>
         </x-slot:actions>
-    </x-sections.hero>
+    </x-ui.hero>
 
     <main>
 
         {{-- STATISTICS SECTION --}}
         <section class="py-16 bg-white dark:bg-background-dark">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <x-sections.section-header
+                <x-ui.section-header
                     title="UMKM di Kelurahan Kami"
                     subtitle="Data terkini Usaha Mikro Kecil dan Menengah"
                     size="md"
                 />
 
                 <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-                    <x-sections.stat-card
+                    <x-ui.stat-card
                         title="Total UMKM"
                         value="234"
                         icon="store"
@@ -68,7 +68,7 @@
                         color="primary"
                     />
 
-                    <x-sections.stat-card
+                    <x-ui.stat-card
                         title="Kuliner"
                         value="89"
                         icon="restaurant"
@@ -76,7 +76,7 @@
                         color="warning"
                     />
 
-                    <x-sections.stat-card
+                    <x-ui.stat-card
                         title="Kerajinan"
                         value="56"
                         icon="handyman"
@@ -84,7 +84,7 @@
                         color="success"
                     />
 
-                    <x-sections.stat-card
+                    <x-ui.stat-card
                         title="Jasa"
                         value="89"
                         icon="build"

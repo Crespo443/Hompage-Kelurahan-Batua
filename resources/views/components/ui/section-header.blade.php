@@ -2,10 +2,10 @@
     Section Header Component
 
     Usage:
-    <x-sections.section-header title="Our Services" />
+    <x-ui.section-header title="Our Services" />
 
     With subtitle:
-    <x-sections.section-header
+    <x-ui.section-header
         title="Our Services"
         subtitle="What we offer"
         :centered="true"

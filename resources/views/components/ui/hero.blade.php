@@ -2,20 +2,20 @@
     Hero Section Component
 
     Usage:
-    <x-sections.hero
+    <x-ui.hero
         title="Welcome to Our Site"
         subtitle="This is a great place"
         :centered="true"
     />
 
     With custom content:
-    <x-sections.hero>
+    <x-ui.hero>
         <x-slot:title>Custom <span class="text-primary">Title</span></x-slot:title>
         <x-slot:subtitle>Custom subtitle text</x-slot:subtitle>
         <x-slot:actions>
             <x-ui.button>Get Started</x-ui.button>
         </x-slot:actions>
-    </x-sections.hero>
+    </x-ui.hero>
 --}}
 
 @props([

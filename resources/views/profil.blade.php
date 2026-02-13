@@ -16,13 +16,13 @@
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
         {{-- HERO HEADER --}}
-        <x-sections.hero size="md" background="white">
+        <x-ui.hero size="md" background="white">
             <x-slot:title>Profil Kelurahan</x-slot:title>
 
             <x-slot:subtitle>
                 Membangun lingkungan yang harmonis, transparan, dan berdaya saing melalui pelayanan publik yang prima dan inovasi digital.
             </x-slot:subtitle>
-        </x-sections.hero>
+        </x-ui.hero>
 
         {{-- VISI & MISI SECTION --}}
         <section class="mb-24 scroll-mt-24" id="visi-misi">
@@ -80,14 +80,14 @@
 
         {{-- STATISTIK SECTION --}}
         <section class="mb-24">
-            <x-sections.section-header
+            <x-ui.section-header
                 title="Data Statistik"
                 subtitle="Informasi terkini tentang Kelurahan"
                 size="lg"
             />
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <x-sections.stat-card
+                <x-ui.stat-card
                     title="Total Penduduk"
                     value="5,432"
                     icon="people"
@@ -96,7 +96,7 @@
                     color="primary"
                 />
 
-                <x-sections.stat-card
+                <x-ui.stat-card
                     title="Jumlah KK"
                     value="1,678"
                     icon="home"
@@ -105,7 +105,7 @@
                     color="success"
                 />
 
-                <x-sections.stat-card
+                <x-ui.stat-card
                     title="UMKM Aktif"
                     value="234"
                     icon="store"
@@ -114,7 +114,7 @@
                     color="warning"
                 />
 
-                <x-sections.stat-card
+                <x-ui.stat-card
                     title="Luas Wilayah"
                     value="12.5 ha"
                     icon="landscape"
@@ -126,7 +126,7 @@
 
         {{-- STRUKTUR ORGANISASI --}}
         <section class="mb-24">
-            <x-sections.section-header
+            <x-ui.section-header
                 title="Struktur Organisasi"
                 subtitle="Pejabat dan staff Kelurahan"
                 size="lg"
@@ -188,7 +188,7 @@
 
         {{-- LAYANAN SECTION --}}
         <section class="mb-24">
-            <x-sections.section-header
+            <x-ui.section-header
                 title="Layanan Kelurahan"
                 subtitle="Berbagai layanan yang kami sediakan"
                 size="lg"

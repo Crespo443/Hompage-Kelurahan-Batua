@@ -2,7 +2,7 @@
     File Upload Component
 
     Usage:
-    <x-sections.file-upload
+    <x-ui.file-upload
         name="document"
         label="Upload KTP"
         accept=".jpg,.png,.pdf"

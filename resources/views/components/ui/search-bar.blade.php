@@ -2,13 +2,13 @@
     Search Bar Component
 
     Usage:
-    <x-sections.search-bar
+    <x-ui.search-bar
         placeholder="Cari sesuatu..."
         action="/search"
     />
 
     With icon and custom button:
-    <x-sections.search-bar
+    <x-ui.search-bar
         icon="search"
         button-text="Cari"
         size="lg"

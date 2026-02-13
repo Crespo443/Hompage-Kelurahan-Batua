@@ -121,12 +121,12 @@ Komponen `head.blade.php` otomatis load:
 <body>
     <x-layout.navbar active-route="kontak" />
     
-    <x-sections.hero>
+    <x-ui.hero>
         <x-slot:title>Hubungi Kami</x-slot:title>
-    </x-sections.hero>
+    </x-ui.hero>
     
     <main>
-        <x-sections.contact-info 
+        <x-ui.contact-info 
             icon="place"
             title="Alamat"
             content="Jl. Merdeka No. 123"
@@ -153,7 +153,7 @@ Komponen `head.blade.php` otomatis load:
 **Highlights:**
 ```blade
 {{-- Statistics --}}
-<x-sections.stat-card 
+<x-ui.stat-card 
     title="Total UMKM"
     value="234"
     icon="store"
@@ -188,10 +188,10 @@ Komponen `head.blade.php` otomatis load:
     :required="true"
 />
 
-<x-sections.divider text="Atau" />
+<x-ui.divider text="Atau" />
 
 {{-- Upload Form --}}
-<x-sections.file-upload 
+<x-ui.file-upload 
     name="document"
     label="Upload KTP"
     accept=".jpg,.png,.pdf"

@@ -73,7 +73,7 @@ Perbandingan kode sebelum dan sesudah menggunakan komponen.
 
 ### AFTER
 ```blade
-<x-sections.hero size="lg">
+<x-ui.hero size="lg">
     <x-slot:title>
         Hubungi <span class="text-primary">Kami</span>
     </x-slot:title>
@@ -81,7 +81,7 @@ Perbandingan kode sebelum dan sesudah menggunakan komponen.
     <x-slot:subtitle>
         Punya pertanyaan atau ingin memberikan saran untuk kemajuan Kelurahan kita?
     </x-slot:subtitle>
-</x-sections.hero>
+</x-ui.hero>
 ```
 
 **Benefits:**
@@ -110,7 +110,7 @@ Perbandingan kode sebelum dan sesudah menggunakan komponen.
 
 ### AFTER
 ```blade
-<x-sections.contact-info 
+<x-ui.contact-info 
     icon="place"
     title="Alamat"
     content="Jl. Merdeka No. 123, Pusat Kota"
@@ -205,7 +205,7 @@ Perbandingan kode sebelum dan sesudah menggunakan komponen.
 
 ### AFTER
 ```blade
-<x-sections.stat-card 
+<x-ui.stat-card 
     title="Total Penduduk"
     value="5,432"
     icon="people"
@@ -245,7 +245,7 @@ Perbandingan kode sebelum dan sesudah menggunakan komponen.
 
 ### AFTER
 ```blade
-<x-sections.file-upload 
+<x-ui.file-upload 
     name="document"
     label="Upload KTP / KK"
     accept=".jpg,.png,.pdf"

@@ -2,10 +2,13 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
-
 class HomeController extends Controller
 {
+    public function welcome()
+    {
+        return view('welcome');
+    }
+
     public function ShowProfilPage()
     {
         return view('profil');
@@ -50,5 +53,4 @@ class HomeController extends Controller
     {
         return view('umkm');
     }
-
 }

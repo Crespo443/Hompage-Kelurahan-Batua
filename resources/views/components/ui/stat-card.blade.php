@@ -2,7 +2,7 @@
     Stat Card Component
 
     Usage:
-    <x-sections.stat-card
+    <x-ui.stat-card
         title="Total Penduduk"
         value="5,432"
         icon="people"
